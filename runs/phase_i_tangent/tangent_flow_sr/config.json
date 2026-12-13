@@ -1,0 +1,15 @@
+{
+  "name": "tangent_flow_sr",
+  "hr_dir": "data/DIV2K_full/DIV2K_train_HR",
+  "prior_ckpt": "runs/phase_f_stage1/struct_prior_v2/last.pth",
+  "steps": 2400,
+  "phase1_steps": 1400,
+  "lr": 0.0003,
+  "ema_decay": 0.996,
+  "w_lpips": 0.6,
+  "w_geo": 0.45,
+  "w_bg": 0.15,
+  "gate_json": "runs/phase_f_stage2/gate_cfg_selected.json",
+  "seed": 2026,
+  "resume": ""
+}

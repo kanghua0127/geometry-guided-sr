@@ -1,0 +1,37 @@
+{
+  "experiment": "E2",
+  "seed": 2026,
+  "kind": "fusion",
+  "checkpoint": "checkpoints/pretrained/001_classicalSR_DIV2K_s48w8_SwinIR-M_x4.pth",
+  "output": "runs/smoke/E2",
+  "adapter_lr": 0.0001,
+  "head_lr": 1e-05,
+  "stage1_steps": 5,
+  "stage2_steps": 5,
+  "patch": 16,
+  "batch": 1,
+  "amp": false,
+  "save_every": 5,
+  "data": {
+    "train": {
+      "hr": "data/ThinTopo-SR/train/HR",
+      "lr": "data/ThinTopo-SR/train/LR"
+    },
+    "valid": {
+      "hr": "data/ThinTopo-SR/valid/HR",
+      "lr": "data/ThinTopo-SR/valid/LR"
+    },
+    "test": {
+      "hr": "data/ThinTopo-SR/test/HR",
+      "lr": "data/ThinTopo-SR/test/LR"
+    },
+    "thintopo": {
+      "hr": "data/ThinTopo-SR/test/HR",
+      "lr": "data/ThinTopo-SR/test/LR"
+    }
+  },
+  "shuffle": false,
+  "smoke": true,
+  "allow_random_smoke": true,
+  "log_every": 1
+}

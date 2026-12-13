@@ -1,0 +1,36 @@
+.DS_Store
+__pycache__/
+*.pyc
+*.egg-info/
+.venv/
+.pytest_cache/
+
+# Large third-party weights are downloaded by scripts/download_weights.sh
+checkpoints/*
+!checkpoints/pisa-sr/
+checkpoints/pisa-sr/*
+!checkpoints/pisa-sr/lora/
+
+# Experiment outputs are regenerated; only the small released weights below are tracked
+runs/*
+!runs/phase_d_rect/
+runs/phase_d_rect/*
+!runs/phase_d_rect/pisa_rect_v2_nogeo/
+!runs/phase_f_stage1/
+runs/phase_f_stage1/*
+!runs/phase_f_stage1/struct_prior_v2/
+!runs/phase_f_stage2/
+runs/phase_f_stage2/*
+!runs/phase_f_stage2/gate_cfg_selected.json
+!runs/phase_f_stage2/struct_diff_v4/
+runs/phase_f_stage2/struct_diff_v4/*
+!runs/phase_f_stage2/struct_diff_v4/config.json
+!runs/phase_i_tangent/
+runs/phase_i_tangent/*
+!runs/phase_i_tangent/tangent_flow_sr/
+
+# Full-size training / evaluation data is downloaded separately (see README)
+data/DIV2K_full/
+data/Urban100/
+data/DRealSR/
+external/

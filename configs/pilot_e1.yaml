@@ -1,0 +1,44 @@
+{
+  "experiment": "E1",
+  "seed": 2026,
+  "kind": "none",
+  "checkpoint": "checkpoints/pretrained/001_classicalSR_DIV2K_s48w8_SwinIR-M_x4.pth",
+  "output": "runs/pilot/E1",
+  "adapter_lr": 0.0001,
+  "head_lr": 1e-05,
+  "stage1_steps": 100,
+  "stage2_steps": 100,
+  "patch": 48,
+  "batch": 1,
+  "amp": false,
+  "save_every": 100,
+  "data": {
+    "train": {
+      "hr": "data/DIV2K/DIV2K_train_HR",
+      "lr": "data/DIV2K/DIV2K_train_LR_bicubic/X4"
+    },
+    "valid": {
+      "hr": "data/DIV2K/DIV2K_valid_HR",
+      "lr": "data/DIV2K/DIV2K_valid_LR_bicubic/X4"
+    },
+    "set5": {
+      "hr": "third_party/SwinIR/testsets/Set5/HR",
+      "lr": "third_party/SwinIR/testsets/Set5/LR_bicubic/X4"
+    },
+    "urban100": {
+      "hr": "data/testsets/Urban100/HR",
+      "lr": "data/testsets/Urban100/LR_bicubic/X4"
+    },
+    "manga109": {
+      "hr": "data/testsets/Manga109/HR",
+      "lr": "data/testsets/Manga109/LR_bicubic/X4"
+    },
+    "thintopo": {
+      "hr": "data/ThinTopo-SR/test/HR",
+      "lr": "data/ThinTopo-SR/test/LR"
+    }
+  },
+  "shuffle": false,
+  "log_every": 10,
+  "protocol": "DIV2K first20 train/first6 val, 200 steps total; preliminary single seed"
+}

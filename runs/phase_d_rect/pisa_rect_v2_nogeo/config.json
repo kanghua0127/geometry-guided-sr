@@ -1,0 +1,16 @@
+{
+  "name": "pisa_rect_v2_nogeo",
+  "hr_dir": "data/DIV2K_full/DIV2K_train_HR",
+  "patch_hr": 384,
+  "steps": 800,
+  "batch_size": 2,
+  "grad_accum": 2,
+  "lr": 0.0002,
+  "w_fid": 1.0,
+  "bg_l1": 0.1,
+  "w_geo": 0.0,
+  "w_lpips": 0.3,
+  "w_tex_pres": 0.25,
+  "no_geo": true,
+  "seed": 2026
+}

@@ -1,0 +1,36 @@
+\documentclass[border=8pt]{standalone}
+\usepackage{booktabs}
+\usepackage{multirow}
+\usepackage[table]{xcolor}
+\usepackage{amsmath}
+\usepackage{mathptmx}
+
+\definecolor{oursbg}{RGB}{236, 253, 245}
+
+\begin{document}
+\begin{tabular}{llccccccccc}
+\multicolumn{11}{l}{\textbf{Table 3.} Same-track 1-step Real-ISR SOTA comparison on \textbf{DRealSR93}, \textbf{Urban100\_RealDeg}, and \textbf{Combined-193}.} \\[2pt]
+\multicolumn{11}{l}{\footnotesize \textbf{Bold} / \underline{underline}: best / 2nd-best per block. \textit{NoGeo}: earlier FiLM latent rectifier trained without geometric terms (not a matched ablation).} \\[4pt]
+\toprule
+\textbf{Benchmark} & \textbf{Method (1-Step Diffusion)} & \textbf{Y-PSNR}$\uparrow$ & \textbf{Y-SSIM}$\uparrow$ & \textbf{LPIPS}$\downarrow$ & \textbf{DISTS}$\downarrow$ & \textbf{MUSIQ}$\uparrow$ & \textbf{CLIPIQA}$\uparrow$ & \textbf{NIQE}$\downarrow$ & \textbf{Ori$^\circ$}$\downarrow$ & \textbf{P5}$\uparrow$ \\
+\midrule
+ & SinSR (CVPR'24) & 28.43 & 0.7501 & 0.3665 & 0.2479 & 55.25 & 0.638 & 6.924 & 19.53 & 2.883 \\
+ & PiSA-SR (CVPR'25, Base) & 28.41 & 0.7802 & 0.2971 & 0.2180 & \textbf{66.14} & \underline{0.701} & \textbf{6.233} & 16.50 & \textbf{3.224} \\
+ & NoGeo (Baseline, $\beta=0.5$) & \underline{29.17} & \underline{0.7947} & \underline{0.2811} & \textbf{0.2103} & 64.12 & 0.678 & 6.568 & \underline{16.44} & 3.172 \\
+\rowcolor{oursbg} \cellcolor{white} & \textbf{StructDiff-v4 (Ours, +23.6M)} & 28.97 & 0.7829 & 0.2937 & \underline{0.2150} & \underline{65.10} & \textbf{0.704} & \underline{6.329} & \underline{16.44} & \underline{3.214} \\
+\rowcolor{oursbg} \cellcolor{white}\multirow{-5}{*}{\shortstack[l]{\textbf{DRealSR93}\\($N=93$)}} & \textbf{TangentFlow-v1 (Ours, +1.09M)} & \textbf{29.51} & \textbf{0.8022} & \textbf{0.2779} & 0.2193 & 61.89 & 0.650 & 6.580 & \textbf{16.17} & 3.113 \\
+\midrule
+ & SinSR (CVPR'24) & \underline{21.13} & 0.5353 & 0.3160 & 0.2309 & 66.85 & 0.636 & 5.898 & 20.16 & 3.168 \\
+ & PiSA-SR (CVPR'25, Base) & 21.05 & \underline{0.5649} & 0.2472 & \underline{0.1911} & \underline{71.39} & \underline{0.661} & 5.503 & 15.30 & 3.386 \\
+ & NoGeo (Baseline, $\beta=0.5$) & \textbf{21.33} & \textbf{0.5693} & 0.2496 & 0.1936 & 70.29 & 0.641 & 5.526 & 15.48 & 3.348 \\
+\rowcolor{oursbg} \cellcolor{white} & \textbf{StructDiff-v4 (Ours, +23.6M)} & 20.94 & 0.5517 & \underline{0.2369} & \textbf{0.1888} & \textbf{71.68} & \textbf{0.682} & \underline{5.320} & \underline{15.28} & \textbf{3.441} \\
+\rowcolor{oursbg} \cellcolor{white}\multirow{-5}{*}{\shortstack[l]{\textbf{Urban100}\\\textbf{RealDeg}\\($N=100$)}} & \textbf{TangentFlow-v1 (Ours, +1.09M)} & 21.12 & 0.5626 & \textbf{0.2344} & 0.1914 & 71.02 & 0.640 & \textbf{5.233} & \textbf{15.21} & \underline{3.401} \\
+\midrule
+ & SinSR (CVPR'24) & 24.65 & 0.6388 & 0.3403 & 0.2391 & 61.26 & 0.637 & 6.392 & 19.86 & 3.031 \\
+ & PiSA-SR (CVPR'25, Base) & 24.60 & 0.6686 & 0.2712 & 0.2040 & \textbf{68.86} & \underline{0.680} & \underline{5.854} & 15.88 & \underline{3.308} \\
+ & NoGeo (Baseline, $\beta=0.5$) & \underline{25.11} & \underline{0.6779} & 0.2647 & \underline{0.2016} & 67.32 & 0.659 & 6.028 & 15.94 & 3.263 \\
+\rowcolor{oursbg} \cellcolor{white} & \textbf{StructDiff-v4 (Ours, +23.6M)} & 24.81 & 0.6631 & \underline{0.2643} & \textbf{0.2014} & \underline{68.51} & \textbf{0.693} & \textbf{5.806} & \underline{15.84} & \textbf{3.332} \\
+\rowcolor{oursbg} \cellcolor{white}\multirow{-5}{*}{\shortstack[l]{\textbf{Combined-193}\\($N=193$)}} & \textbf{TangentFlow-v1 (Ours, +1.09M)} & \textbf{25.16} & \textbf{0.6781} & \textbf{0.2554} & 0.2048 & 66.62 & 0.645 & 5.882 & \textbf{15.67} & 3.262 \\
+\bottomrule
+\end{tabular}
+\end{document}

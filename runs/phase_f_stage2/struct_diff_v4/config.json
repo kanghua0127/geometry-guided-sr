@@ -1,0 +1,21 @@
+{
+  "name": "struct_diff_v4",
+  "hr_dir": "data/DIV2K_full/DIV2K_train_HR",
+  "prior_ckpt": "runs/phase_f_stage1/struct_prior_v2/last.pth",
+  "init_ckpt": "runs/phase_f_stage2/struct_diff_v3/last.pth",
+  "patch_hr": 384,
+  "steps": 1500,
+  "batch_size": 2,
+  "grad_accum": 2,
+  "lr": 0.0001,
+  "ema_decay": 0.995,
+  "w_fid": 0.35,
+  "w_lpips": 0.55,
+  "w_geo": 0.3,
+  "w_reg": 0.1,
+  "attn_rank": 96,
+  "gate_json": "runs/phase_f_stage2/gate_cfg_selected.json",
+  "gate_mode": "dual_attn",
+  "seed": 2026,
+  "resume": ""
+}

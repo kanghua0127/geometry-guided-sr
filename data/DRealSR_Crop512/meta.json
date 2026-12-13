@@ -1,0 +1,6 @@
+{
+  "count": 93,
+  "lr_size": 128,
+  "hr_size": 512,
+  "bicubic_rgb_psnr": 27.865830700578933
+}
